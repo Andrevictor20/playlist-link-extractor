@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Playlist Link Extractor 🎬
 
-## Getting Started
+Um utilitário web minimalista e super-rápido para extrair links de playlists públicas do YouTube.
+Desenvolvido com **Next.js**, **Tailwind CSS** e **youtubei.js**, esta aplicação funciona inteiramente no lado do servidor (sem depender da API oficial do Google ou uso de chaves), extraindo todos os vídeos e disponibilizando opções ágeis para cópia e exportação.
 
-First, run the development server:
+## ✨ Funcionalidades
+
+- **Extração Rápida:** Cole o link de qualquer playlist do YouTube (mesmo com parâmetros estranhos como `?si=`) e deixe a mágica acontecer.
+- **Bypass de Limites:** Suporte à paginação contínua e playlists grandes (testado com +150 vídeos sem problemas).
+- **Sem API Key:** Baseado inteiramente no robusto _youtubei.js_, dispensando configuração de credenciais do YouTube.
+- **Busca em Tempo Real:** Filtre instantaneamente os vídeos pelo título após a extração.
+- **Cópia Inteligente:** Copie os links individualmente (com _feedback_ visual) ou copie todos de uma só vez para sua área de transferência.
+- **Exportação .txt:** Baixe rapidamente um arquivo de texto limpo com os links (um por linha), automaticamente nomeado com o título da playlist.
+
+## 🚀 Tecnologias
+
+- **Framework:** Next.js 14+ (App Router)
+- **Linguagem:** TypeScript
+- **Estilização:** Tailwind CSS
+- **Ícones:** Lucide React
+- **Extração de Dados:** [youtubei.js](https://github.com/LuanRT/YouTube.js)
+
+## 📦 Como rodar localmente
+
+Clone o repositório e instale as dependências. É recomendado utilizar o `npm` mas você pode usar o seu gerenciador de pacotes favorito.
 
 ```bash
+# 1. Clone o repositório
+git clone https://github.com/SEU_USUARIO/playlist-link-extractor.git
+
+# 2. Acesse a pasta
+cd playlist-link-extractor
+
+# 3. Instale as dependências
+npm install
+
+# 4. Rode o servidor local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Após iniciar o servidor, abra [http://localhost:3000](http://localhost:3000) no seu navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🤝 Contribuição
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Fique à vontade para abrir _issues_ e enviar _pull requests_. 
+Qualquer ajuda para deixar o aplicativo melhor é bem-vinda!
 
-## Learn More
+## 📄 Licença
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Este projeto é de código aberto e está sob a licença MIT. Sinta-se livre para usar, modificar e distribuir.
